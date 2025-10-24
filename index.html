@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Imagen Información</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <main id="tarjeta">
+        <div class="receta-item">
+            <img src="img/uno.jpg" alt="pastel" id="img-pastel" onclick="mostrarReceta('info-pastel')">
+        </div>
+
+        <div id="info-pastel" class="info-receta">
+            <div class="receta-contenido">
+                <div class="contenido-dividido">
+                    <div class="receta-texto">
+                        <h1>Carlota de limon</h1>
+                        <h3>Ingredientes:</h3>
+                        <ul>
+                            <li>1 Lata de Leche Condensada LA LECHERA</li>
+                            <li>1 Lata de Leche Evaporada CARNATION CLAVEL</li>
+                            <li>1/4 Taza de Jugo de limón colado</li>
+                            <li>30 Galletas Marías</li>
+                            <li>1 Limón cortado en rodajas</li>
+                            <li>5 Galletas Marías troceadas</li>
+                            <li>1 Rama de Menta desinfectada</li>
+                            <li>1 Limón (su ralladura)</li>
+                        
+                        </ul>
+
+                        <h3>Procedimiento:</h3>
+                        <p>
+                           
+                            1.Licúa la Leche Condensada LA LECHERA con la Leche Evaporada CARNATION CLAVEL y sin dejar de licuar, agrega poco a poco el jugo de limón.
+                            Agrega
+                           <p></p>
+                            2.En un refractario cuadrado, coloca una capa de galletas, un poco de la mezcla de limón y repite hasta terminar con el resto de los ingredientes. Cubre con plástico adherente y refrigera por 1 hora o hasta que esté firme.
+                            Decora
+                            <p></p>
+                            3.Decora con las rodajas de limón, las galletas troceadas, las hojas de menta y la ralladura de limón. Ofrece.
+                        </p>
+                    </div>
+
+                    <div class="receta-imagen">
+                        <img src="img/uno.jpg">
+                    </div>
+                </div>
+
+                <button class="boton-cerrar" onclick="cerrarReceta('info-pastel')">Cerrar Receta</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
